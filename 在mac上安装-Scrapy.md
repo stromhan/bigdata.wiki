@@ -33,6 +33,7 @@ pip install Scrapy
 。。。。。
 。。。。。
 ## 5、确认是否安装成功
+```
 (pythontest) jack:bin jack$ scrapy
 Scrapy 1.3.2 - no active project
 
@@ -54,3 +55,4 @@ Available commands:
   [ more ]      More commands available when run from project directory
 
 Use "scrapy <command> -h" to see more info about a command
+```
