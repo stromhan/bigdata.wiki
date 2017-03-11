@@ -3,6 +3,7 @@
 ## 2、注意对virtualenv-15.1.0及其子目录要有777权限，需要用root用户赋权限
 ## 3、确认已经安装pip
 
+```
 (pythontest) jack:bin jack$ ls -l /Users/jack/Downloads/virtualenv-15.1.0/pythontest/bin
 total 200
 -rw-r--r--  1 root  staff   2109  2  5 22:35 activate
@@ -20,6 +21,7 @@ lrwxr-xr-x  1 root  staff      6  2  5 22:35 python2 -> python
 lrwxr-xr-x  1 root  staff      6  2  5 22:35 python2.7 -> python
 -rwxr-xr-x  1 root  staff    422  2 19 18:16 scrapy
 -rwxr-xr-x  1 root  staff    258  2  5 22:35 wheel
+```
 ## 4、利用pip安装scrapy
 pip install Scrapy
 
